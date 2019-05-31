@@ -14,12 +14,12 @@ Testflight & Jotform
 ## Deploy 2 Production
 App Store Connect
 ## Measure & Validate
-Firebase Analytics
+[Google Analytics for Firebase](https://firebase.google.com/docs/analytics/?authuser=0)
 ## Performance Feedback
 Bug Report Form
 ## Continuous Monitoring
 Bitrise during build and deployment.
 
-Crashlytics from Firebase 
+[Crashlytics](https://firebase.google.com/docs/crashlytics?authuser=0) from Firebase 
 
 ## Security Best Practice Checklist
