@@ -14,7 +14,12 @@ Testflight & Jotform
 ## Deploy 2 Production
 App Store Connect
 ## Measure & Validate
+Firebase Analytics
 ## Performance Feedback
+Bug Report Form
 ## Continuous Monitoring
+Bitrise during build and deployment.
 
+Crashlytics from Firebase 
 
+## Security Best Practice Checklist
